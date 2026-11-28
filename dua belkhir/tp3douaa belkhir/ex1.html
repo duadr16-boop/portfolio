@@ -1,0 +1,99 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Formulaire Client</title>
+</head>
+
+<body>
+
+<form>
+
+<fieldset>
+    <legend><mark>Client</mark></legend>
+
+    <table>
+        <tr>
+            <td><b>Civilite</b></td>
+            <td>
+                <input type="radio" name="civilite" value="Mademoiselle" checked>
+                Mademoiselle
+
+                <input type="radio" name="civilite" value="Madame">
+                Madame
+
+                <input type="radio" name="civilite" value="Monsieur">
+                Monsieur
+            </td>
+        </tr>
+
+        <tr>
+            <td><b>Nom/Prenom</b></td>
+            <td>
+                <input type="text" size="45">
+            </td>
+        </tr>
+
+        <tr>
+            <td><b>Adresse</b></td>
+            <td>
+                <textarea rows="3" cols="53">Rue No, Boite postale</textarea>
+            </td>
+        </tr>
+
+        <tr>
+            <td><b>No postal / Localite</b></td>
+            <td>
+                <input type="text" size="22">
+                <input type="text" value="Lausanne" size="22">
+            </td>
+        </tr>
+
+        <tr>
+            <td><b>Pays</b></td>
+            <td>
+                <select>
+                    <option selected>Suisse</option>
+                    <option>Tunisie</option>
+                    <option>France</option>
+                    <option>Allemagne</option>
+                </select>
+            </td>
+        </tr>
+
+        <tr>
+            <td><b>Plateforme(s)</b></td>
+            <td>
+                <input type="checkbox" checked> Windows
+                <input type="checkbox" checked> Macintosh
+                <input type="checkbox"> Unix
+            </td>
+        </tr>
+
+        <tr>
+            <td><b>Application(s)</b></td>
+            <td>
+                <select multiple size="6">
+                    <option>Bureautique</option>
+                    <option>DAO</option>
+                    <option>Statistiques</option>
+                    <option>SGBD</option>
+                    <option>Internet</option>
+                </select>
+            </td>
+        </tr>
+    </table>
+
+</fieldset>
+
+<br>
+
+<div align="right">
+    <input type="submit" value="Soumettre formulaire">
+    <input type="reset" value="Effacer">
+</div>
+
+</form>
+
+</body>
+</html>

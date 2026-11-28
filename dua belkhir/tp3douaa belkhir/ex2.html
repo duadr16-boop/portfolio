@@ -1,0 +1,136 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Formulaire de saisie</title>
+</head>
+
+<body>
+
+<form>
+
+<fieldset>
+    <legend>Formulaire de saisie</legend>
+
+    <table>
+        <tr>
+            <td>Nom :</td>
+            <td><input type="text" name="nom"></td>
+        </tr>
+
+        <tr>
+            <td>Prénom :</td>
+            <td><input type="text" name="prenom"></td>
+        </tr>
+
+        <tr>
+            <td>Date et heure :</td>
+            <td><input type="datetime-local" name="dateheure"></td>
+        </tr>
+
+        <tr>
+            <td>Date :</td>
+            <td><input type="date" name="date"></td>
+        </tr>
+
+        <tr>
+            <td>Mois :</td>
+            <td><input type="month" name="mois"></td>
+        </tr>
+
+        <tr>
+            <td>Semaine :</td>
+            <td><input type="week" name="semaine"></td>
+        </tr>
+
+        <tr>
+            <td>Heure :</td>
+            <td><input type="time" name="heure"></td>
+        </tr>
+
+        <tr>
+            <td>Âge :</td>
+            <td><input type="number" name="age" min="1"></td>
+        </tr>
+
+        <tr>
+            <td>E-mail :</td>
+            <td><input type="email" name="email"></td>
+        </tr>
+
+        <tr>
+            <td>Site web :</td>
+            <td><input type="url" name="site" placeholder="Entrez une URL HTTP"></td>
+        </tr>
+
+        <tr>
+            <td>Couleur préférée :</td>
+            <td><input type="color" name="couleur"></td>
+        </tr>
+
+        <tr>
+            <td>Téléphone :</td>
+            <td><input type="tel" name="telephone"></td>
+        </tr>
+
+        <tr>
+            <td>Pays :</td>
+            <td>
+                <select name="pays">
+                    <option selected>Tunisie</option>
+                    <option>France</option>
+                    <option>Suisse</option>
+                    <option>Allemagne</option>
+                </select>
+            </td>
+        </tr>
+    </table>
+
+    <fieldset>
+        <legend>Lieu de naissance</legend>
+
+        <input type="radio" name="lieu" value="Tunis"> Tunis
+        <input type="radio" name="lieu" value="Sousse"> Sousse
+        <input type="radio" name="lieu" value="Mahdia"> Mahdia
+        <input type="radio" name="lieu" value="Autre"> Autre
+    </fieldset>
+
+    <br>
+
+    Adresse postale :
+    <textarea name="adresse" rows="2" cols="30"></textarea>
+
+    <br><br>
+
+    Semestre :
+    <select name="semestre">
+        <option>S1</option>
+        <option>S2</option>
+        <option>S3</option>
+        <option>S4</option>
+        <option>S5</option>
+        <option>S6</option>
+    </select>
+
+    <fieldset>
+        <legend>Connaissances</legend>
+
+        <input type="checkbox" name="connaissances" value="HTML"> HTML
+        <input type="checkbox" name="connaissances" value="CSS"> CSS
+        <input type="checkbox" name="connaissances" value="JavaScript"> JavaScript
+        <input type="checkbox" name="connaissances" value="PHP"> PHP
+
+    </fieldset>
+
+    <br>
+
+    <input type="button" value="Valider">
+    <input type="submit" value="Envoyer">
+    <input type="reset" value="Réinitialiser">
+
+</fieldset>
+
+</form>
+
+</body>
+</html>
